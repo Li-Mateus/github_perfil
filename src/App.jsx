@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 import Perfil from "./components/Perfil";
-import Formulario from "./components/Formulario";
+// import Formulario from "./components/Formulario";
 import ReposList from "./components/Repolist";
 
 function App() {
@@ -10,7 +10,10 @@ function App() {
 
   return(
     <>
-      <input type="text" onBlur={(e) => setNomeUsuario(e.target.value)} />
+      <h1>Busca de usuários no GitHub</h1><br />
+      <p>Veja os repositórios de um usuário rapidamente</p><br />
+      <label htmlFor="user">Insira aqui o nome de usuário: </label>
+      <input type="text" name="user" onBlur={(e) => setNomeUsuario(e.target.value)} />
 
       {nomeUsuario.length > 4 && (
         <>
